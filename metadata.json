@@ -1,0 +1,6 @@
+{
+  "name": "HR 活動小助手",
+  "description": "專為 HR 設計的活動工具，支援上傳 CSV 或文字貼上名單，提供動畫隨機抽獎（可設定重複與否）以及多功能智慧分組（支援跨部門平衡分配）與視覺化結果呈現。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
